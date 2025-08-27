@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Enums_Mccarty_Logan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E898124E-900C-4947-8F9D-0E57C7FC1071}|Enums_Mccarty_Logan\\Enums_Mccarty_Logan.csproj|c:\\users\\loganmccarty\\source\\repos\\enums_mccarty_logan\\enums_mccarty_logan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E898124E-900C-4947-8F9D-0E57C7FC1071}|Enums_Mccarty_Logan\\Enums_Mccarty_Logan.csproj|solutionrelative:enums_mccarty_logan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Enums_Mccarty_Logan\\Enums_Mccarty_Logan\\Program.cs",
+              "RelativeDocumentMoniker": "Enums_Mccarty_Logan\\Program.cs",
+              "ToolTip": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Enums_Mccarty_Logan\\Enums_Mccarty_Logan\\Program.cs",
+              "RelativeToolTip": "Enums_Mccarty_Logan\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:53:30.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

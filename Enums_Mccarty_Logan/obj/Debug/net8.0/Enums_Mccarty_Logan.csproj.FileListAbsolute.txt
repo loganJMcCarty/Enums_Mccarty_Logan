@@ -1,0 +1,14 @@
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\bin\Debug\net8.0\Enums_Mccarty_Logan.exe
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\bin\Debug\net8.0\Enums_Mccarty_Logan.deps.json
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\bin\Debug\net8.0\Enums_Mccarty_Logan.runtimeconfig.json
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\bin\Debug\net8.0\Enums_Mccarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\bin\Debug\net8.0\Enums_Mccarty_Logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\Enums_Mccarty_Logan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\Enums_Mccarty_Logan.AssemblyInfoInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\Enums_Mccarty_Logan.AssemblyInfo.cs
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\Enums_Mccarty_Logan.csproj.CoreCompileInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\Enums_Mccarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\refint\Enums_Mccarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\Enums_Mccarty_Logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\Enums_Mccarty_Logan.genruntimeconfig.cache
+C:\Users\LOGANMCCARTY\source\repos\Enums_Mccarty_Logan\Enums_Mccarty_Logan\obj\Debug\net8.0\ref\Enums_Mccarty_Logan.dll
